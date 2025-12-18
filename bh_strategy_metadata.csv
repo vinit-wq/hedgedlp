@@ -1,0 +1,2 @@
+experimentid,pool_address,exchange,hedge_market,hedge_inst_id,wallet_address,vault_address,strategy_type,objective,notes,staus,amount0,amount1,amount0_usd,amount1_usd,hedge_entry_price_usd,hedge_size,hedge_execution_token_price_usd,trading_fee_usd,experiment_start_time_epoch
+STEER_ALM_HEDGE_1,0x76eb2c0c8adabc6be513a1f3b6cc9191d017fac7,OKX,OPTION,BTC-USD-260130-85000-P,0x073d5a15eEDeFEF1ce7aACA625bc032f6D780836,0x95e92ebcf1fd717a52619e0fcf50d5a7c24464b7,steer,,,Active,0.04666287,5581.202861,4328.634473,5581.202861,330,0.1,85000,2.8,1764779114
